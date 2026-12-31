@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "kachabadam.aternos.me",
-    "port": 44488,
+    "ip": "kachabadam.playserver.pro",
+    "port": 11568,
     "version": "1.20.1",
     "try-creative": false
   },
